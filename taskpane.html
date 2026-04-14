@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plantilla de cita</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 16px;
+      background: #f7f7f7;
+      color: #222;
+    }
+    h1 {
+      font-size: 18px;
+      margin: 0 0 12px;
+    }
+    p {
+      font-size: 13px;
+      line-height: 1.5;
+      margin: 0 0 10px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    textarea {
+      width: 100%;
+      min-height: 220px;
+      box-sizing: border-box;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      resize: vertical;
+      font-size: 13px;
+      line-height: 1.5;
+      background: #fff;
+    }
+    .buttons {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    button {
+      border: 0;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 13px;
+      cursor: pointer;
+      background: #0f6cbd;
+      color: #fff;
+    }
+    button.secondary {
+      background: #666;
+    }
+    #status {
+      margin-top: 12px;
+      font-size: 13px;
+      padding: 10px;
+      background: #fff;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+      min-height: 20px;
+    }
+    .small {
+      font-size: 12px;
+      color: #555;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Texto automático para cita</h1>
+  <p>Guarda aquí tu texto estándar y luego insértalo en la cita con un clic.</p>
+
+  <label for="templateText">Plantilla</label>
+  <textarea id="templateText"></textarea>
+
+  <div class="buttons">
+    <button id="saveBtn" type="button">Guardar plantilla</button>
+    <button id="insertBtn" type="button">Insertar en la cita</button>
+    <button id="resetBtn" type="button" class="secondary">Restablecer ejemplo</button>
+  </div>
+
+  <div id="status">Cargando...</div>
+  <p class="small">Consejo: puedes dejar marcadores como [Nombre], [Hora] o [Indicaciones] y luego completarlos manualmente.</p>
+
+  <script src="taskpane.js"></script>
+</body>
+</html>
